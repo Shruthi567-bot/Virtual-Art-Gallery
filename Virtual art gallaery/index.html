@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Virtual Art Gallery</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>Virtual Art Gallery</h1>
+    <nav>
+      <button onclick="navigate('prev')">← Previous</button>
+      <button onclick="navigate('next')">Next →</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="gallery-container">
+      <img id="art-image" src="assets/images/art1.jpg" alt="Artwork"/>
+      <div id="art-info" class="info-popup">Title: Art 1<br>Description: Abstract color burst.</div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Virtual Art Gallery</p>
+  </footer>
+
+  <audio id="bg-music" src="assets/audio/background.mp3" autoplay loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
